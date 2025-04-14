@@ -10,5 +10,6 @@
 
 ## Part E
 
-![PartE_SequenceDiagram](https://github.com/user-attachments/assets/f1c75ed5-dabc-4b13-b7d8-4fb26ecef659)
+![PartE_SequenceDiagram](https://github.com/user-attachments/assets/748b371f-285f-4507-a3a7-8e3b212619e4)
+
 
