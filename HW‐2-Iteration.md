@@ -7,3 +7,8 @@
 | UC2             | 3              | Player turns on flashlight | Object Creation: Instantiate flashlight beam. <br> Object Associations: Attach beam to player’s position/direction. <br> Object Modifications: Light up nearby tiles. <br> Background: Raycasting or area illumination logic. |
 | UC2             | 4a             | Enemy within flashlight becomes visible | Object Modifications: Enemy visibility toggled on. <br> Object Associations: Activate enemy AI logic. <br> Background: Visibility detection activates rendering and AI. |
 | UC2             | 4b             | No enemies in flashlight range | Object Modifications: Maintain hidden state of enemies. <br> Background: Visibility logic confirms no intersecting objects, and maintains the current state. |
+
+## Part E
+
+![PartE_SequenceDiagram](https://github.com/user-attachments/assets/f1c75ed5-dabc-4b13-b7d8-4fb26ecef659)
+
