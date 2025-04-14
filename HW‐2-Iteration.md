@@ -12,4 +12,8 @@
 
 ![PartE_SequenceDiagram](https://github.com/user-attachments/assets/748b371f-285f-4507-a3a7-8e3b212619e4)
 
+## Part F
+
+![Partf](https://github.com/user-attachments/assets/5856e7a9-6b3b-422c-88b2-8e31a7740e85)
+
 
