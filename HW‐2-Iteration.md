@@ -1,4 +1,4 @@
-## Part D
+## Part D Non-trivial steps identification
 | Use Case ID | Step Number | Description | Background Processes (Object Creation / Association / Modification) |
 |-----------------|----------------|-----------------|--------------------------------------------------------------------------|
 | UC1             | 1              | Player starts moving using WASD keys | Object Associations: Link keyboard input to player movement logic. <br> Object Modifications: Update the player's position object. <br> Background: Input event listener triggers movement function. |
@@ -8,15 +8,15 @@
 | UC2             | 4a             | Enemy within flashlight becomes visible | Object Modifications: Enemy visibility toggled on. <br> Object Associations: Activate enemy AI logic. <br> Background: Visibility detection activates rendering and AI. |
 | UC2             | 4b             | No enemies in flashlight range | Object Modifications: Maintain hidden state of enemies. <br> Background: Visibility logic confirms no intersecting objects, and maintains the current state. |
 
-## Part E
+## Part E Usecase Realization
 
 ![PartE_SequenceDiagram](https://github.com/user-attachments/assets/748b371f-285f-4507-a3a7-8e3b212619e4)
 
-## Part F
+## Part F Design Class Diagram
 
 ![Partf](https://github.com/user-attachments/assets/5856e7a9-6b3b-422c-88b2-8e31a7740e85)
 
-## Part G
+## Part G Testing
 
 # Use Case - Enemy within flashlight becomes visible
 
