@@ -27,6 +27,8 @@
 - Flashlight is ON and pointing at an enemy.
 - Enemy is within the flashlight’s radius.
 
+![Screenshot 2025-04-16 165934](https://github.com/user-attachments/assets/7dead749-5764-4e6a-b976-a6ca204287eb)
+
 **Expected Output:**
 - Enemy visibility status: `true`.
 - Enemy AI activates (starts chasing the player).
@@ -36,6 +38,8 @@
 ## Scenario 2: Enemy Outside Flashlight Radius
 **Input:**
 - Flashlight is ON, but the enemy is outside its radius.
+
+![Screenshot 2025-04-16 164930](https://github.com/user-attachments/assets/e1a9be2e-df53-471b-b26d-e788b321f4b4)
 
 **Expected Output:**
 - Enemy visibility status: `false`.
