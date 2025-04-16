@@ -16,4 +16,8 @@
 
 ![Partf](https://github.com/user-attachments/assets/5856e7a9-6b3b-422c-88b2-8e31a7740e85)
 
+## Part G
+
+# Use Case - Enemy within flashlight becomes visible
+
 
