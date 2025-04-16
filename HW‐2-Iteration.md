@@ -45,7 +45,7 @@
 - Enemy visibility status: `false`.
 - Enemy AI remains inactive.
 
-# Scenario 3: Defeat Visible Enemy and Increment Kill Counter
+## Scenario 3: Defeat Visible Enemy and Increment Kill Counter
 
 ## Preconditions:
 - Flashlight is ON and illuminating an enemy.
@@ -56,7 +56,7 @@
 
 ## Test Steps & Validation
 
-### 1. Player Shoots Visible Enemy
+## 1. Player Shoots Visible Enemy
 
 **Input:**
 - Player presses fire button while aiming at illuminated enemy.
