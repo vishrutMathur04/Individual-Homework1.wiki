@@ -45,4 +45,33 @@
 - Enemy visibility status: `false`.
 - Enemy AI remains inactive.
 
+# Scenario 3: Defeat Visible Enemy and Increment Kill Counter
+
+## Preconditions:
+- Flashlight is ON and illuminating an enemy.
+- Enemy is visible (AI is active).
+- Player has a weapon equipped.
+
+---
+
+## Test Steps & Validation
+
+### 1. Player Shoots Visible Enemy
+
+**Input:**
+- Player presses fire button while aiming at illuminated enemy.
+- Weapon projectile hits enemy.
+
+**Expected Output:**
+ Enemy health drops to 0 (or below).  
+ Enemy:  
+  - Plays death animation.  
+  - Disappears from maze.  
+  - Triggers `onDefeated()` event.  
+ Kill counter increases by +1 (e.g., 3 → 4).  
+ UI updates:  
+  - Kill counter displays new value.  
+
+![Screenshot 2025-04-16 170426](https://github.com/user-attachments/assets/436e4be5-ea11-49a4-a2a8-72c08cd27cae)
+
 
