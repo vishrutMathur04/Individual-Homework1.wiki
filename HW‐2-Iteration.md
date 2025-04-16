@@ -20,4 +20,25 @@
 
 # Use Case - Enemy within flashlight becomes visible
 
+# Scenarios for Enemy Interaction with Flashlight
+
+## Scenario 1: Enemy in Flashlight Radius
+**Input:**
+- Flashlight is ON and pointing at an enemy.
+- Enemy is within the flashlight’s radius.
+
+**Expected Output:**
+- Enemy visibility status: `true`.
+- Enemy AI activates (starts chasing the player).
+
+---
+
+## Scenario 2: Enemy Outside Flashlight Radius
+**Input:**
+- Flashlight is ON, but the enemy is outside its radius.
+
+**Expected Output:**
+- Enemy visibility status: `false`.
+- Enemy AI remains inactive.
+
 
