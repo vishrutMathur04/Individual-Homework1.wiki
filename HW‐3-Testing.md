@@ -55,8 +55,13 @@ Key behaviors:
 | B5 | Empty array | 2 | [] | 0 |
 | B6 | Single element | 1 | [2] | 2 |
 
-## HW3-PartE: Java Implementation and JUnit Tests
 
+
+## HW3-Part: JUnit Test Cases
+
+![Screenshot 2025-05-05 005720](https://github.com/user-attachments/assets/7e6b2964-498f-4bc8-8e86-33dd5697775d)
+
+## HW3-PartE: Java Implementation and JUnit Tests
 **Average.java:**
 ```java
 public class Average {
@@ -74,9 +79,6 @@ public class Average {
 }
 
 
-## HW3-Part: JUnit Test Cases
-
-![Screenshot 2025-05-05 005720](https://github.com/user-attachments/assets/7e6b2964-498f-4bc8-8e86-33dd5697775d)
 
 
 
