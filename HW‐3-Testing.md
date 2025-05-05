@@ -72,3 +72,5 @@ public class Average {
         return average;
     }
 }
+## HW3-Part: JUnit Test Cases
+![image](https://github.com/user-attachments/assets/06cc090d-21a8-4978-9bb8-7ef10bfbf67d)
