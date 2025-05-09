@@ -57,6 +57,7 @@ Key behaviors:
 
 
 
+
 ## HW3-Part: JUnit Test Cases
 
 ![Screenshot 2025-05-05 005720](https://github.com/user-attachments/assets/7e6b2964-498f-4bc8-8e86-33dd5697775d)
@@ -77,6 +78,15 @@ public class Average {
         return average;
     }
 }
+
+Failure Analysis:
+The issue stemmed from the loop skipping the first element of the array, which resulted in incorrect average calculations whenever the first element was supposed to be included. This happened because the loop began at index 1 instead of index 0. As a result, test cases like testAverageWithFirstKElements, testAverageWhenKExceedsArrayLength, and testAverageWithNegativeAndPositiveValues failed due to the exclusion of the initial element.
+
+The issue could be resolved by reverting and then initialization the loop to int i = 0.
+
+Used EclEmma to detect 
+![image](https://github.com/user-attachments/assets/6150a75d-2b1a-45cf-b464-49a87f09e85f)
+
 
 
 
