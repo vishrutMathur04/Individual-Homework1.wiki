@@ -62,7 +62,7 @@ Key behaviors:
 
 ![Screenshot 2025-05-05 005720](https://github.com/user-attachments/assets/7e6b2964-498f-4bc8-8e86-33dd5697775d)
 
-Part G Code Coverage
+## Part G
 <img width="307" alt="Screenshot 2025-05-08 210317" src="https://github.com/user-attachments/assets/c5a51ba7-eb11-4d2f-b8b9-4de934fb943e" />
 
 ## HW3-PartE: Java Implementation and JUnit Tests
