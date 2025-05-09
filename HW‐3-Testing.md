@@ -62,6 +62,9 @@ Key behaviors:
 
 ![Screenshot 2025-05-05 005720](https://github.com/user-attachments/assets/7e6b2964-498f-4bc8-8e86-33dd5697775d)
 
+Part G Code Coverage
+<img width="307" alt="Screenshot 2025-05-08 210317" src="https://github.com/user-attachments/assets/c5a51ba7-eb11-4d2f-b8b9-4de934fb943e" />
+
 ## HW3-PartE: Java Implementation and JUnit Tests
 **Average.java:**
 ```java
@@ -79,14 +82,13 @@ public class Average {
     }
 }
 
-Failure Analysis:
+Part F Failure Analysis:
 The issue stemmed from the loop skipping the first element of the array, which resulted in incorrect average calculations whenever the first element was supposed to be included. This happened because the loop began at index 1 instead of index 0. As a result, test cases like testAverageWithFirstKElements, testAverageWhenKExceedsArrayLength, and testAverageWithNegativeAndPositiveValues failed due to the exclusion of the initial element.
 
 The issue could be resolved by reverting and then initialization the loop to int i = 0.
 
 
-Code Coverage
-<img width="307" alt="Screenshot 2025-05-08 210317" src="https://github.com/user-attachments/assets/c5a51ba7-eb11-4d2f-b8b9-4de934fb943e" />
+
 
 
 
