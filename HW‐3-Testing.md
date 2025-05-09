@@ -84,10 +84,9 @@ The issue stemmed from the loop skipping the first element of the array, which r
 
 The issue could be resolved by reverting and then initialization the loop to int i = 0.
 
-Used EclEmma to detect 
-![image](https://github.com/user-attachments/assets/6150a75d-2b1a-45cf-b464-49a87f09e85f)
 
-
+Code Coverage
+<img width="307" alt="Screenshot 2025-05-08 210317" src="https://github.com/user-attachments/assets/c5a51ba7-eb11-4d2f-b8b9-4de934fb943e" />
 
 
 
